@@ -1,0 +1,1 @@
+This repository contains C++ programs created for AI - Programming for AI.
